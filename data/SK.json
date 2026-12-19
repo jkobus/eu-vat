@@ -6,6 +6,76 @@
             "type": "REDUCED",
             "rate": {
                 "type": "REDUCED_RATE",
+                "value": 5
+            },
+            "situationOn": "2026-07-01+02:00",
+            "cpaCodes": {
+                "code": [
+                    {
+                        "value": "90.02.11",
+                        "description": "Performing arts event production and presentation services"
+                    },
+                    {
+                        "value": "90.04.10",
+                        "description": "Arts facility operation services"
+                    },
+                    {
+                        "value": "91.02.10",
+                        "description": "Museum operation services"
+                    }
+                ]
+            },
+            "category": {
+                "identifier": "CULTURAL_EVENTS",
+                "description": "Admission to shows, theatres, circuses, fairs, amusement parks, concerts, museums, zoos, cinemas, exhibitions and similar cultural events and facilities"
+            },
+            "comment": "Production and performance of performing arts, operation of artistic venues – admission to theatrical performances, puppet theatre shows, opera, ballet, musicals, or other similar cultural performances, and services related to the operation of museums."
+        },
+        {
+            "memberState": "SK",
+            "type": "REDUCED",
+            "rate": {
+                "type": "REDUCED_RATE",
+                "value": 5
+            },
+            "situationOn": "2026-07-01+02:00",
+            "cpaCodes": {
+                "code": {
+                    "value": "93.11.1",
+                    "description": "Sports facility operation services"
+                }
+            },
+            "category": {
+                "identifier": "ADMISSION_SPORTING_EVENTS",
+                "description": "Admission to sporting events"
+            },
+            "comment": "Operation of sports facilities – only services related to admission to sports events."
+        },
+        {
+            "memberState": "SK",
+            "type": "REDUCED",
+            "rate": {
+                "type": "REDUCED_RATE",
+                "value": 5
+            },
+            "situationOn": "2026-07-01+02:00",
+            "cpaCodes": {
+                "code": {
+                    "value": "93.13.1",
+                    "description": "Services of fitness facilities"
+                }
+            },
+            "category": {
+                "identifier": "SPORTING_EVENTS",
+                "description": "Admission to sporting events"
+            },
+            "comment": "Reduced rate only on fitness facilities\/centres services."
+        },
+        {
+            "memberState": "SK",
+            "type": "REDUCED",
+            "rate": {
+                "type": "REDUCED_RATE",
                 "value": 19
             },
             "situationOn": "2026-07-01+02:00",
@@ -486,26 +556,6 @@
             "type": "REDUCED",
             "rate": {
                 "type": "REDUCED_RATE",
-                "value": 19
-            },
-            "situationOn": "2026-07-01+02:00",
-            "cpaCodes": {
-                "code": {
-                    "value": "56",
-                    "description": "Food and beverage serving services"
-                }
-            },
-            "category": {
-                "identifier": "RESTAURANT",
-                "description": "Restaurant and catering services, it being possible to exclude the supply of (alcoholic and\/or non-alcoholic) beverages"
-            },
-            "comment": "Reduced VAT rate on restaurant services (only non-alcoholic beverages). Alcoholic beverages in restaurants to be taxed at a standard rate of 23 %."
-        },
-        {
-            "memberState": "SK",
-            "type": "REDUCED",
-            "rate": {
-                "type": "REDUCED_RATE",
                 "value": 5
             },
             "situationOn": "2026-07-01+02:00",
@@ -537,12 +587,23 @@
         },
         {
             "memberState": "SK",
-            "type": "STANDARD",
+            "type": "REDUCED",
             "rate": {
-                "type": "DEFAULT",
-                "value": 23
+                "type": "REDUCED_RATE",
+                "value": 19
             },
-            "situationOn": "2026-07-01+02:00"
+            "situationOn": "2026-07-01+02:00",
+            "cpaCodes": {
+                "code": {
+                    "value": "56",
+                    "description": "Food and beverage serving services"
+                }
+            },
+            "category": {
+                "identifier": "RESTAURANT",
+                "description": "Restaurant and catering services, it being possible to exclude the supply of (alcoholic and\/or non-alcoholic) beverages"
+            },
+            "comment": "Reduced VAT rate on restaurant services (only non-alcoholic beverages). Alcoholic beverages in restaurants to be taxed at a standard rate of 23 %."
         },
         {
             "memberState": "SK",
@@ -680,6 +741,15 @@
         },
         {
             "memberState": "SK",
+            "type": "STANDARD",
+            "rate": {
+                "type": "DEFAULT",
+                "value": 23
+            },
+            "situationOn": "2026-07-01+02:00"
+        },
+        {
+            "memberState": "SK",
             "type": "REDUCED",
             "rate": {
                 "type": "REDUCED_RATE",
@@ -767,76 +837,6 @@
                 "description": "Supply of goods and services by organisations recognised as being devoted to social wellbeing by Member States and engaged in welfare or social security work"
             },
             "comment": "Supply of goods and services by organisations recognised as being devoted to social wellbeing by Member States and engaged in welfare or social security work, in so far as those transactions are not exempt pursuant to Articles 132, 135 and 136. (Act No. 112\/2018)"
-        },
-        {
-            "memberState": "SK",
-            "type": "REDUCED",
-            "rate": {
-                "type": "REDUCED_RATE",
-                "value": 5
-            },
-            "situationOn": "2026-07-01+02:00",
-            "cpaCodes": {
-                "code": [
-                    {
-                        "value": "90.02.11",
-                        "description": "Performing arts event production and presentation services"
-                    },
-                    {
-                        "value": "90.04.10",
-                        "description": "Arts facility operation services"
-                    },
-                    {
-                        "value": "91.02.10",
-                        "description": "Museum operation services"
-                    }
-                ]
-            },
-            "category": {
-                "identifier": "CULTURAL_EVENTS",
-                "description": "Admission to shows, theatres, circuses, fairs, amusement parks, concerts, museums, zoos, cinemas, exhibitions and similar cultural events and facilities"
-            },
-            "comment": "Production and performance of performing arts, operation of artistic venues – admission to theatrical performances, puppet theatre shows, opera, ballet, musicals, or other similar cultural performances, and services related to the operation of museums."
-        },
-        {
-            "memberState": "SK",
-            "type": "REDUCED",
-            "rate": {
-                "type": "REDUCED_RATE",
-                "value": 5
-            },
-            "situationOn": "2026-07-01+02:00",
-            "cpaCodes": {
-                "code": {
-                    "value": "93.11.1",
-                    "description": "Sports facility operation services"
-                }
-            },
-            "category": {
-                "identifier": "ADMISSION_SPORTING_EVENTS",
-                "description": "Admission to sporting events"
-            },
-            "comment": "Operation of sports facilities – only services related to admission to sports events."
-        },
-        {
-            "memberState": "SK",
-            "type": "REDUCED",
-            "rate": {
-                "type": "REDUCED_RATE",
-                "value": 5
-            },
-            "situationOn": "2026-07-01+02:00",
-            "cpaCodes": {
-                "code": {
-                    "value": "93.13.1",
-                    "description": "Services of fitness facilities"
-                }
-            },
-            "category": {
-                "identifier": "SPORTING_EVENTS",
-                "description": "Admission to sporting events"
-            },
-            "comment": "Reduced rate only on fitness facilities\/centres services."
         }
     ]
 }
